@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengumuman Kelulusan MI Salafiyah Sidorejo</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#15803d',
+            primaryDark: '#166534',
+            primaryLight: '#22c55e',
+            accent: '#f0fdf4',
+            surface: '#ffffff',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-display { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 20px rgba(34,197,94,0.3); } 50% { box-shadow: 0 0 40px rgba(34,197,94,0.6); } }
+    .animate-fade-up { animation: fadeUp 0.8s ease forwards; }
+    .animate-fade-up-delay { animation: fadeUp 0.8s ease 0.2s forwards; opacity: 0; }
+    .animate-fade-up-delay2 { animation: fadeUp 0.8s ease 0.4s forwards; opacity: 0; }
+    .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+    .countdown-box { background: linear-gradient(135deg, #166534, #15803d); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body bg-gray-50 text-gray-800 overflow-auto">
+  <div id="app" class="w-full h-full"><!-- Page: Home -->
+   <div id="page-home" class="w-full min-h-full flex flex-col"><!-- Header -->
+    <header class="bg-gradient-to-br from-primaryDark via-primary to-primaryLight text-white py-16 px-6 text-center relative overflow-hidden">
+     <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-10 left-10 w-32 h-32 border-2 border-white rounded-full"></div>
+      <div class="absolute bottom-10 right-10 w-48 h-48 border-2 border-white rounded-full"></div>
+      <div class="absolute top-1/2 left-1/3 w-20 h-20 border border-white rounded-full"></div>
+     </div>
+     <div class="relative z-10 max-w-3xl mx-auto">
+      <div class="animate-fade-up">
+       <div class="w-20 h-20 mx-auto mb-6 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm"><i data-lucide="graduation-cap" class="w-10 h-10"></i>
+       </div>
+       <h1 id="main-title" class="font-display text-2xl md:text-4xl font-bold leading-tight mb-4">Pengumuman Kelulusan Siswa<br>
+        MI SALAFIYAH SIDOREJO<br>
+        Warungasem Batang</h1>
+       <p class="text-lg md:text-xl opacity-90 font-light">Tahun Pelajaran 2025/2026</p>
+      </div>
+     </div>
+    </header><!-- Countdown -->
+    <div class="animate-fade-up-delay px-6 -mt-8 relative z-10">
+     <div class="max-w-2xl mx-auto countdown-box rounded-2xl p-6 text-white text-center shadow-xl">
+      <p class="text-sm uppercase tracking-widest opacity-80 mb-3">Hitung Mundur Menuju Pengumuman</p>
+      <div id="countdown-display" class="flex justify-center gap-3 md:gap-6">
+       <div class="bg-white/15 backdrop-blur rounded-xl p-3 md:p-4 min-w-[60px]"><span id="cd-days" class="block text-2xl md:text-3xl font-bold">--</span> <span class="text-xs opacity-80">Hari</span>
+       </div>
+       <div class="bg-white/15 backdrop-blur rounded-xl p-3 md:p-4 min-w-[60px]"><span id="cd-hours" class="block text-2xl md:text-3xl font-bold">--</span> <span class="text-xs opacity-80">Jam</span>
+       </div>
+       <div class="bg-white/15 backdrop-blur rounded-xl p-3 md:p-4 min-w-[60px]"><span id="cd-mins" class="block text-2xl md:text-3xl font-bold">--</span> <span class="text-xs opacity-80">Menit</span>
+       </div>
+       <div class="bg-white/15 backdrop-blur rounded-xl p-3 md:p-4 min-w-[60px]"><span id="cd-secs" class="block text-2xl md:text-3xl font-bold">--</span> <span class="text-xs opacity-80">Detik</span>
+       </div>
+      </div>
+      <p id="countdown-status" class="mt-3 text-sm opacity-80"></p>
+     </div>
+    </div><!-- Sambutan -->
+    <section class="animate-fade-up-delay max-w-3xl mx-auto px-6 py-12">
+     <h2 class="font-display text-xl md:text-2xl font-bold text-primary mb-6 text-center">Sambutan Kepala Sekolah</h2>
+     <div id="principal-speech" class="bg-white rounded-2xl shadow-lg p-6 md:p-8 border border-green-100 text-justify leading-relaxed text-gray-700">
+      <p class="mb-4">Assalamu'alaikum Warahmatullahi Wabarakatuh.</p>
+      <p class="mb-4">Alhamdulillah, segala puji bagi Allah SWT yang telah memberikan rahmat dan karunia-Nya sehingga siswa-siswi MI Salafiyah Sidorejo dapat menyelesaikan pendidikan dengan baik pada tahun pelajaran 2025/2026.</p>
+      <p class="mb-4">Kami mengucapkan selamat kepada seluruh siswa yang telah dinyatakan lulus. Semoga ilmu yang telah diperoleh selama menempuh pendidikan di MI Salafiyah Sidorejo dapat menjadi bekal yang bermanfaat untuk melanjutkan pendidikan ke jenjang berikutnya.</p>
+      <p class="mb-4">Kepada orang tua dan wali murid, kami mengucapkan terima kasih atas kepercayaan dan kerjasamanya selama ini. Semoga putra-putri kita senantiasa diberikan kemudahan dalam menuntut ilmu.</p>
+      <p>Wassalamu'alaikum Warahmatullahi Wabarakatuh.</p>
+      <p class="mt-6 font-semibold text-primary">Kepala MI Salafiyah Sidorejo</p>
+     </div>
+    </section><!-- Button Cek Kelulusan -->
+    <section class="animate-fade-up-delay2 text-center pb-16 px-6"><button id="btn-cek" onclick="showCekPage()" class="pulse-glow inline-flex items-center gap-3 bg-primary hover:bg-primaryDark text-white font-semibold text-lg px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg"> <i data-lucide="search" class="w-5 h-5"></i> Cek Kelulusan Siswa </button>
+    </section>
+   </div><!-- Page: Cek Kelulusan -->
+   <div id="page-cek" class="w-full min-h-full hidden flex-col">
+    <header class="bg-gradient-to-r from-primaryDark to-primary text-white py-8 px-6">
+     <div class="max-w-2xl mx-auto flex items-center gap-4"><button onclick="showHomePage()" class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center hover:bg-white/30 transition"> <i data-lucide="arrow-left" class="w-5 h-5"></i> </button>
+      <div>
+       <h1 class="font-display text-xl md:text-2xl font-bold">Cek Kelulusan</h1>
+       <p class="text-sm opacity-80">MI Salafiyah Sidorejo - TP 2025/2026</p>
+      </div>
+     </div>
+    </header>
+    <div class="flex-1 px-6 py-10">
+     <div class="max-w-lg mx-auto"><!-- Form -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 md:p-8 border border-green-100">
+       <div class="text-center mb-6">
+        <div class="w-16 h-16 mx-auto mb-4 bg-accent rounded-full flex items-center justify-center"><i data-lucide="user-check" class="w-8 h-8 text-primary"></i>
+        </div>
+        <h2 class="font-display text-lg font-bold text-gray-800">Masukkan NISN Anda</h2>
+        <p class="text-sm text-gray-500 mt-1">Ketik NISN untuk mengecek status kelulusan</p>
+       </div>
+       <form id="form-cek" onsubmit="cekKelulusan(event)"><label for="input-nisn" class="block text-sm font-medium text-gray-700 mb-2">NISN (Nomor Induk Siswa Nasional)</label> <input id="input-nisn" type="text" inputmode="numeric" placeholder="Contoh: 0146308819" class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-primary focus:ring-2 focus:ring-green-100 outline-none transition text-center text-lg tracking-wider" maxlength="10"> <button type="submit" class="w-full mt-4 bg-primary hover:bg-primaryDark text-white font-semibold py-3 rounded-xl transition-all duration-300 flex items-center justify-center gap-2"> <i data-lucide="search" class="w-5 h-5"></i> Cek Kelulusan </button>
+       </form>
+      </div><!-- Result -->
+      <div id="result-area" class="mt-6 hidden"></div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+    // Data siswa
+    const students = [
+      {nisn:"0146308819",nama:"ALMAIRA WASFA`UWFIYNAA",status:"LULUS"},
+      {nisn:"3139428010",nama:"ALWANI FEBRIANA",status:"LULUS"},
+      {nisn:"3133202317",nama:"ALYA NESYA PRATIWI",status:"LULUS"},
+      {nisn:"3134362819",nama:"ASKANA SAKHI",status:"LULUS"},
+      {nisn:"0146557217",nama:"AULIA ANDYA PUTRI",status:"LULUS"},
+      {nisn:"3145179019",nama:"BILQIS AZZAHRA OKTAVIANA",status:"LULUS"},
+      {nisn:"3132401858",nama:"CINDI EMAS AYU NINGTIYAS",status:"LULUS"},
+      {nisn:"0147224389",nama:"DWI ASTUTI LATHIFAH",status:"LULUS"},
+      {nisn:"0142264269",nama:"HAFIZA ASTILA SHABIRA",status:"LULUS"},
+      {nisn:"3145747301",nama:"KEYLA AYU AZAHRA",status:"LULUS"},
+      {nisn:"3149180115",nama:"LAILATUL ANASTASYA JULIANTI",status:"LULUS"},
+      {nisn:"3144131197",nama:"M SURYA APRINO",status:"LULUS"},
+      {nisn:"3144539727",nama:"MALIKA HAFSARI PUTRI",status:"LULUS"},
+      {nisn:"3141616235",nama:"MELATI KARIMAH",status:"LULUS"},
+      {nisn:"3131651945",nama:"MUCH YUSUF ABDULLAH",status:"LULUS"},
+      {nisn:"3139082030",nama:"MUHAMAD QIANNO ALFATIH",status:"LULUS"},
+      {nisn:"3142294188",nama:"MUHAMMAD RAFIANDRA",status:"LULUS"},
+      {nisn:"0131185917",nama:"MUHAMMAD WILLY PRASETYO",status:"LULUS"},
+      {nisn:"3148372539",nama:"MUHAMMAD YUSUF",status:"LULUS"},
+      {nisn:"0147004918",nama:"NADHIRA THAFANA",status:"LULUS"},
+      {nisn:"3140287732",nama:"NAGITA DWI ANGGRAINI",status:"LULUS"},
+      {nisn:"3138483673",nama:"NAJWA JAMILA",status:"LULUS"},
+      {nisn:"3130400083",nama:"NAUFAL AFKAR RAMADHAN",status:"LULUS"},
+      {nisn:"3132913181",nama:"NIRMALA FIQROTUL AMNA",status:"LULUS"},
+      {nisn:"3147124563",nama:"RAFA AL GHAZALI",status:"LULUS"},
+      {nisn:"3135950164",nama:"REVAN MAULANA",status:"LULUS"},
+      {nisn:"3149494699",nama:"TALITA ZAHRUN NAJA",status:"LULUS"},
+      {nisn:"0129974207",nama:"TEDDY SAIFUL UMAR",status:"LULUS"},
+      {nisn:"3130417760",nama:"ADILA SYAKIRA RAMADHANI",status:"LULUS"},
+      {nisn:"3141144432",nama:"AMIRA FAIHA JINNAN",status:"LULUS"},
+      {nisn:"3138954382",nama:"ASANYA ARURAROJA",status:"LULUS"},
+      {nisn:"3136848991",nama:"ASRAF ZAHIRUL UBAID",status:"LULUS"},
+      {nisn:"3132439906",nama:"AULIA IZZATUNNISA",status:"LULUS"},
+      {nisn:"3145822265",nama:"AZITA FELA RAMANDANI",status:"LULUS"},
+      {nisn:"3137698338",nama:"DINI RAHMA ARFIVA",status:"LULUS"},
+      {nisn:"3146703571",nama:"DITHA HAYUNINGTYAS",status:"LULUS"},
+      {nisn:"3148223100",nama:"FAJRA NADA NADIFA",status:"LULUS"},
+      {nisn:"3144398937",nama:"FATIA HANUN ARIFAH",status:"LULUS"},
+      {nisn:"0143289489",nama:"FREYA NAINA LATHIFAH",status:"LULUS"},
+      {nisn:"3132105870",nama:"KARIMATUN NISA'",status:"LULUS"},
+      {nisn:"3149782314",nama:"KARIN AFRILLIANI",status:"LULUS"},
+      {nisn:"3144980514",nama:"KAYLA LATIFAH AZZAHRA",status:"LULUS"},
+      {nisn:"3130713687",nama:"KENZIE HAMIZAN ALFATIH",status:"LULUS"},
+      {nisn:"3148302948",nama:"LAFIF NAJY",status:"LULUS"},
+      {nisn:"3143892705",nama:"LAYINATU ZIFA",status:"LULUS"},
+      {nisn:"3130456869",nama:"M. ILHAM KHANIZAM",status:"LULUS"},
+      {nisn:"3141024174",nama:"MARSINATUL NAJIHA",status:"LULUS"},
+      {nisn:"0139632207",nama:"MOCHAMMAD ARSYI EFENDY",status:"LULUS"},
+      {nisn:"3141175536",nama:"MUHAMMAD AZMI IZDIHAR",status:"LULUS"},
+      {nisn:"3134553802",nama:"MUHAMMAD FAZA MAULANA",status:"LULUS"},
+      {nisn:"3148274460",nama:"MUHAMMAD HIKAM",status:"LULUS"},
+      {nisn:"3143573674",nama:"MUHAMMAD MUTAMAKKIN",status:"LULUS"},
+      {nisn:"3145910815",nama:"NADINE ELSA PUTRI",status:"LULUS"},
+      {nisn:"3132136169",nama:"NUR HIDAYAH",status:"LULUS"},
+      {nisn:"3139902835",nama:"NUR LAILA KUSTINA",status:"LULUS"},
+      {nisn:"3134907418",nama:"SALISA KAMILATUN NAJWA",status:"LULUS"},
+      {nisn:"3144071902",nama:"SYIFA APRILIA SALSABILA",status:"LULUS"},
+      {nisn:"3130751997",nama:"TALITA HASNA KIRANA",status:"LULUS"},
+      {nisn:"0149664831",nama:"ZAHRA SALISA APRIANI",status:"LULUS"}
+    ];
+
+    // Target: 2 Juni 2026 pukul 08:00 WIB (UTC+7 = 01:00 UTC)
+    const targetDate = new Date('2026-06-02T01:00:00Z');
+
+    function isOpen() {
+      return new Date() >= targetDate;
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+      const diff = targetDate - now;
+      const statusEl = document.getElementById('countdown-status');
+      if (diff <= 0) {
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-mins').textContent = '00';
+        document.getElementById('cd-secs').textContent = '00';
+        statusEl.textContent = '🎉 Pengumuman telah dibuka!';
+        return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('cd-days').textContent = String(d).padStart(2,'0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2,'0');
+      document.getElementById('cd-mins').textContent = String(m).padStart(2,'0');
+      document.getElementById('cd-secs').textContent = String(s).padStart(2,'0');
+      statusEl.textContent = 'Pengumuman dibuka: 2 Juni 2026, pukul 08:00 WIB';
+    }
+
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    function showCekPage() {
+      document.getElementById('page-home').classList.add('hidden');
+      document.getElementById('page-cek').style.display = 'flex';
+      document.getElementById('result-area').classList.add('hidden');
+      document.getElementById('input-nisn').value = '';
+      lucide.createIcons();
+    }
+
+    function showHomePage() {
+      document.getElementById('page-home').classList.remove('hidden');
+      document.getElementById('page-cek').style.display = 'none';
+    }
+
+    function cekKelulusan(e) {
+      e.preventDefault();
+      const nisn = document.getElementById('input-nisn').value.trim();
+      const resultArea = document.getElementById('result-area');
+      resultArea.classList.remove('hidden');
+
+      if (!nisn) {
+        resultArea.innerHTML = `<div class="bg-yellow-50 border border-yellow-300 rounded-xl p-5 text-center"><div class="flex justify-center mb-2"><i data-lucide="alert-triangle" class="w-8 h-8 text-yellow-500"></i></div><p class="font-semibold text-yellow-700">Harap masukkan NISN terlebih dahulu.</p></div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      if (!isOpen()) {
+        resultArea.innerHTML = `<div class="bg-blue-50 border border-blue-300 rounded-xl p-6 text-center"><div class="flex justify-center mb-3"><i data-lucide="clock" class="w-10 h-10 text-blue-500"></i></div><p class="font-bold text-blue-800 text-lg mb-2">Pengumuman Kelulusan Belum Dimulai</p><p class="text-blue-600 text-sm">Pengumuman akan dibuka pada tanggal <strong>2 Juni 2026 pukul 08:00 WIB</strong>. Harap cek kembali sesuai waktu yang telah ditentukan.</p></div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      const found = students.find(s => s.nisn === nisn);
+      if (!found) {
+        resultArea.innerHTML = `<div class="bg-red-50 border border-red-300 rounded-xl p-6 text-center"><div class="flex justify-center mb-3"><i data-lucide="x-circle" class="w-10 h-10 text-red-500"></i></div><p class="font-bold text-red-800 text-lg mb-2">NISN Tidak Ditemukan</p><p class="text-red-600 text-sm">NISN <strong>${nisn}</strong> tidak terdaftar dalam database kelulusan MI Salafiyah Sidorejo. Harap cek kembali NISN Anda dan pastikan sudah benar.</p></div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      resultArea.innerHTML = `
+        <div class="bg-gradient-to-br from-green-50 to-emerald-50 border-2 border-green-400 rounded-2xl p-6 text-center shadow-lg">
+          <div class="flex justify-center mb-4"><div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center"><i data-lucide="check-circle" class="w-9 h-9 text-white"></i></div></div>
+          <h3 class="font-display text-2xl font-bold text-green-800 mb-4">🎉 SELAMAT! 🎉</h3>
+          <div class="bg-white rounded-xl p-4 text-left space-y-3 border border-green-200">
+            <div class="flex justify-between items-center border-b border-green-100 pb-2"><span class="text-sm text-gray-500">Nama</span><span class="font-bold text-gray-800">${found.nama}</span></div>
+            <div class="flex justify-between items-center border-b border-green-100 pb-2"><span class="text-sm text-gray-500">NISN</span><span class="font-semibold text-gray-700">${found.nisn}</span></div>
+            <div class="flex justify-between items-center"><span class="text-sm text-gray-500">Status</span><span class="font-bold text-green-600 text-lg">${found.status} ✅</span></div>
+          </div>
+          <p class="mt-4 text-sm text-green-700">Dinyatakan lulus dari MI Salafiyah Sidorejo<br>Tahun Pelajaran 2025/2026</p>
+        </div>`;
+      lucide.createIcons();
+    }
+
+    // Element SDK
+    const defaultConfig = {
+      welcome_title: 'Pengumuman Kelulusan Siswa MI SALAFIYAH SIDOREJO Warungasem Batang Tahun Pelajaran 2025/2026',
+      principal_message: '',
+      background_color: '#15803d',
+      surface_color: '#ffffff',
+      text_color: '#1f2937',
+      primary_action_color: '#15803d',
+      secondary_action_color: '#166534',
+      font_family: 'Plus Jakarta Sans',
+      font_size: 16
+    };
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => {
+        const font = config.font_family || defaultConfig.font_family;
+        document.body.style.fontFamily = `${font}, sans-serif`;
+      },
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ["welcome_title", config.welcome_title || defaultConfig.welcome_title],
+        ["principal_message", config.principal_message || defaultConfig.principal_message]
+      ])
+    });
+
+    // Init icons
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9fa56e731035e785',t:'MTc3ODU0NzA0OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
